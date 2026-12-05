@@ -1,6 +1,8 @@
-# Music-Player-Beta
+# Music-Player-Alpha
 Hello everyone This is a music player application but Beta version if there is a bug tell the admin
 
 //⚠️Still in Alpha Stage⚠️//
-# Why Name It's Music Players Beta and version beta but the version is alpha 
-> because of a mistake I forgot the name, so it's okay I'll change the name and version later, actually it's not a Beta version but an Alpha version 
+# why?, Alpha version 1.1 should be 0.1.1 and 0.1
+> Because the Sketchware application cannot use 0 at the beginning of the version, that's why I use 1 for alpha, once again this is Alpha and sorry if the version 1.0 and others are similar to the stable release.
+# MADE IN SKETCHWARE WITH THE HELP OF CHATGPT 
+_BYE 😉👋_
