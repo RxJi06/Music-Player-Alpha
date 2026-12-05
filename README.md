@@ -1,5 +1,5 @@
 # Music-Player-Alpha
-Hello everyone This is a music player application but Beta version if there is a bug tell the admin
+Hello everyone This is a music player application but Alpha version if there is a bug tell the admin
 
 //⚠️Still in Alpha Stage⚠️//
 # why?, Alpha version 1.1 should be 0.1.1 and 0.1
